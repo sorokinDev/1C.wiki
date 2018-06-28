@@ -5,3 +5,4 @@ FIXES
 Features
 -------------------------
 - [Добавление склада при загрузке заказа](https://gist.github.com/sorokinDev/7c7419a0c2ef949ad53b1e62f56959ff)
+- [Добавление оплаты в чек при загрузке заказа](https://gist.github.com/sorokinDev/bde3986d1426bb0e817700b2401451c4)
