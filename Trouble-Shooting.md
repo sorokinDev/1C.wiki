@@ -9,4 +9,5 @@
 ***Источник решения:*** http://1chelp.net/articles/vosstanavlivaem-numeraciyu-dokumentov-ili-spravochnikov-v-1s-8.html
 
 ## В 64-битной версии 1С: Предприятие не работает касса
-### Решение: Неизвестно
+### Решение
+Неизвестно
