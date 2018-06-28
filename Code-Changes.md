@@ -1,0 +1,7 @@
+FIXES
+--------------------------
+- [НДС при загрузке заказа всегда 18%](https://gist.github.com/sorokinDev/79030b4fae0aea4475b88c6997bcec20)
+
+Features
+-------------------------
+- [Добавление склада при загрузке заказа](https://gist.github.com/sorokinDev/7c7419a0c2ef949ad53b1e62f56959ff)
