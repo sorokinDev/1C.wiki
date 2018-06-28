@@ -1,7 +1,10 @@
 ```
 //VOVA ADDED BEGIN
 Код, который добавил я
-//VOVA ADDED BEGIN
+//VOVA ADDED END
+//VOVA DELETED BEGIN
+Код, который я удалил
+//VOVA DELETED END
 
 Функция ПолучитьПоСтавкеНДСЗначениеДляЗагрузки(ПарамЗначениеСтавкиНДС) //Это то, как я написал
 // VOVA CHANGED BEFORE
